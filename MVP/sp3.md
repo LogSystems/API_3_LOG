@@ -8,7 +8,7 @@
 ---
 
 ## 📝 Descrição da Solução
-> Breve explicação do que será desenvolvido e entregue nesta etapa.  
+
 - Piloto limitado as cidades de São José dos Campos, Taubaté e Caçapava
 - Métricas utilizadas para otimização: 
 | 1 | Jornada de trabalho de 8 horas, sendo 7 horas trabalhadas;|
